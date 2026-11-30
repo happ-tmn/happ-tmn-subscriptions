@@ -4,6 +4,7 @@ hysteria2://16c526a7-dd82-4277-97f3-55cd41ea2664@189.74.114.49:54183?sni=outh.ya
 hysteria2://8d2c3bee-d3eb-499e-9db3-287d01571d86@185.41.161.215:23?sni=fin5.zazadayy.online#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria2://6345ee32-7b62-4584-902d-07cfe588a02e@185.255.115.14:25232?sni=03e488t.es9.h1clayd.click&pinSHA256=a485db68fa1e0d3a712e1fcdb48fe57c5107666159be520f9ce8c77f727b0d88#%F0%9F%87%A9%F0%9F%87%AA%20%40happ_tmn
 hysteria2://lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a:np2.1.YPKilUXn7wrTip51qu0PblEbA0CuaopMSEDrIGoMv2k@5.180.27.81:443?sni=n51.neproxy.net#%F0%9F%87%B0%F0%9F%87%BF%20%40happ_tmn
+hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@56.10.145.63:443?sni=www.bing.com#%F0%9F%87%B8%F0%9F%87%AC%20%40happ_tmn
 hysteria2://ee77291e-68c9-4eb8-8da0-53fe8350077d@191.217.216.188:443?sni=hynl.video-convert.pro&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
 hysteria://198.200.57.142:22335?alpn=h3&auth=github.com/Alvin9999-newpac/fanqiang&downmbps=55&password=github.com/Alvin9999-newpac/fanqiang&servername=bing.com&peer=bing.com&sub_tag=P002-260618&upmbps=11&udp=true#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
 hysteria2://528960151dfb61782dc3b2181dbf572340df6fd233c2a143@69.8.139.88:32443?sni=tw.cyh777.top&obfs=salamander&obfs-password=88cf97ba4f9d4f05f51eda4b551424c7#%40happ_tmn
@@ -11,6 +12,7 @@ hysteria://198.200.57.142:22335?alpn=h3&auth=github.com/Alvin9999-newpac/fanqian
 hysteria2://8d2c3bee-d3eb-499e-9db3-287d01571d86@185.41.161.215:21?sni=fin3.zazadayy.online#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria://38.6.222.131:11008?alpn=h3&auth=dongtaiwang.com&downmbps=55&password=dongtaiwang.com&servername=bing.com&peer=bing.com&upmbps=11#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
 hysteria://38.6.222.131:11008?alpn=h3&auth=dongtaiwang.com&downmbps=55&password=dongtaiwang.com&servername=bing.com&peer=bing.com&sub_tag=P002-260618&upmbps=11&udp=true#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
+hysteria2://2394e300-ebf5-11f1-b313-1b16cabe5eff@c6ytl9iep497.bosfiles.net:48263?sni=c6ytl9iep497.bosfiles.net&security=tls#%40happ_tmn
 hysteria2://8d70435f-55c2-4ca6-90ad-f107073575a8@109.107.168.199:10543?sni=res.d3x7.biz#%F0%9F%87%A9%F0%9F%87%AA%20%40happ_tmn
 hysteria2://6345ee32-7b62-4584-902d-07cfe588a02e@us3b.h1cloud.asia:25043?sni=b1636ft.us17.h1clayd.shop&security=tls&pinSHA256=df817af6d3b9bd450c6245173355c87352446f7a670d955568e262f6969724a9#%40happ_tmn
 hysteria2://8d70435f-55c2-4ca6-90ad-f107073575a8@tw.d3x7.biz:10543?sni=res.d3x7.biz&security=tls#%40happ_tmn
@@ -30,6 +32,7 @@ hysteria2://665cba60-5ee3-4346-893e-f1af0b54f026@209.9.200.168:443?sni=www.bing.
 hysteria2://8d2c3bee-d3eb-499e-9db3-287d01571d86@185.41.161.215:888?sni=fin4.zazadayy.online#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria2://lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a:np2.1.YPKilUXn7wrTip51qu0PblEbA0CuaopMSEDrIGoMv2k@n50.neproxy.net:443?sni=n50.neproxy.net&security=tls#%40happ_tmn
 hysteria://198.200.57.142:22335?alpn=h3&auth=github.com/Alvin9999-newpac/fanqiang&downmbps=55&upmbps=11&x_toolall-mihomo=true#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
+hysteria2://2394e300-ebf5-11f1-b313-1b16cabe5eff@apkaz-1.bosx.net:8444?sni=apkaz-1.bosx.net&security=tls#%40happ_tmn
 hysteria2://d4b22fd3@189.24.108.68:27841?sni=www.bing.com#%F0%9F%87%A9%F0%9F%87%AA%20%40happ_tmn
 hysteria2://8d70435f-55c2-4ca6-90ad-f107073575a8@192.142.55.228:10545?sni=res.d3x7.biz#%F0%9F%87%B3%F0%9F%87%B1%20%40happ_tmn
 hysteria2://6345ee32-7b62-4584-902d-07cfe588a02e@45.89.105.218:25043?sni=b1636ft.us17.h1clayd.shop&pinSHA256=df817af6d3b9bd450c6245173355c87352446f7a670d955568e262f6969724a9#%F0%9F%87%A8%F0%9F%87%BE%20%40happ_tmn
@@ -49,6 +52,7 @@ hysteria2://2394e300-ebf5-11f1-b313-1b16cabe5eff@50.7.196.235:8444?sni=apkaz-2.b
 hysteria2://68eb9113-416b-4ac9-8b10-4de023aec876@217.198.5.195:443?sni=hysteria-gjrao4f1.concept7.ru&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria2://68eb9113-416b-4ac9-8b10-4de023aec876@72.56.34.198:443?sni=ru.mediavitrina.com&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria2://6345ee32-7b62-4584-902d-07cfe588a02e@85.117.240.253:25043?sni=b1636ft.us17.h1clayd.shop#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
+hysteria://198.200.57.142:22335?alpn=h3&auth=github.com/Alvin9999-newpac/fanqiang&downmbps=55&upmbps=11&x_toolall-mihomo=true&udp=true#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
 hysteria2://25a567dd-a86b-4411-af3b-829e2b26956a@189.74.114.49:54183?sni=outh.yandex-cloud.org#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria2://lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a:np2.1.YPKilUXn7wrTip51qu0PblEbA0CuaopMSEDrIGoMv2k@45.88.12.202:443?sni=n55.neproxy.net#%F0%9F%87%A9%F0%9F%87%AA%20%40happ_tmn
 hysteria://38.6.222.132:11008?alpn=h3&auth=dongtaiwang.com&downmbps=55&password=dongtaiwang.com&servername=bing.com&peer=bing.com&upmbps=11&udp=true#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
@@ -60,11 +64,11 @@ hysteria2://ac2079f1-483e-42f1-93ae-4bc05e2937cc@31.59.74.181:30443?sni=static60
 hysteria2://6260affa-b5c5-4bf5-9968-a172032ffd5d@84.54.44.219:9447?sni=hy-chi.velo-vpn.org&security=tls#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?sni=127.0.0.1#%40happ_tmn
 hysteria2://lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a:np2.1.YPKilUXn7wrTip51qu0PblEbA0CuaopMSEDrIGoMv2k@n55.neproxy.net:443?sni=n55.neproxy.net&security=tls#%40happ_tmn
-hysteria2://6ac6d17d-040c-4fab-940e-8f5d72c3fed6@135.126.21.106:443?sni=de1-balance.rezproffx.ru&insecure=0#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
-hysteria2://d088405a-7e24-48c7-851d-5a4b48aa9e2e@asb.arlozhang.qzz.io:34473?insecure=1&sni=asb.arlozhang.qzz.io#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
-hysteria2://6ac6d17d-040c-4fab-940e-8f5d72c3fed6@135.126.21.107:443?sni=de2-balance.rezproffx.ru#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
-hysteria2://6ac6d17d-040c-4fab-940e-8f5d72c3fed6@135.126.21.107:443?sni=de2-balance.rezproffx.ru&insecure=0#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
-hysteria2://6ac6d17d-040c-4fab-940e-8f5d72c3fed6@135.126.21.106:443?sni=de1-balance.rezproffx.ru#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?sni=mother-earth.fyi#%F0%9F%87%A6%F0%9F%87%AA%20%40happ_tmn
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?insecure=1&sni=mother-earth.fyi#%F0%9F%87%A6%F0%9F%87%AA%20%40happ_tmn
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?sni=mother-earth.fyi&insecure=0#%F0%9F%87%A6%F0%9F%87%AA%20%40happ_tmn
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?sni=127.0.0.1&insecure=1#%F0%9F%87%A6%F0%9F%87%AA%20%40happ_tmn
+hysteria2://8ea3b839-a364-4402-992d-aa6b5d3d2166@48.102.214.173:4444?sni=fl1.edgeport.cloud&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
+hysteria2://6ac6d17d-040c-4fab-940e-8f5d72c3fed6@135.126.21.107:443?sni=de2-balance.rezproffx.ru#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
+hysteria2://6ac6d17d-040c-4fab-940e-8f5d72c3fed6@135.126.21.107:443?sni=de2-balance.rezproffx.ru&insecure=0#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
+hysteria2://6ac6d17d-040c-4fab-940e-8f5d72c3fed6@135.126.21.107:443?insecure=1&sni=de2-balance.rezproffx.ru#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?sni=mother-earth.fyi#%F0%9F%87%A6%F0%9F%87%AA%20%40happ_tmn
