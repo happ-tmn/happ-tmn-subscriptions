@@ -1,3 +1,4 @@
 tuic://b2c6384c-f63d-11ec-b1b3-f23c91cfbbc9:b2c6384c-f63d-11ec-b1b3-f23c91cfbbc9@03e42837-tpneo0-tpsg94-1jbj0.pccw6.hyhuawei.com:443?congestion_control=bbr&udp_relay_mode=native&alpn=h3&sni=03e42837-tpneo0-tpsg94-1jbj0.pccw6.hyhuawei.com#%40happ_tmn
 tuic://2c01eae6-0b6a-11ee-a058-f23c91369f2d:2c01eae6-0b6a-11ee-a058-f23c91369f2d@104bf23a-tpneo0-tzkd63-1jr1u.sj.gotochinatown.net:443?congestion_control=bbr&udp_relay_mode=native&alpn=h3&sni=104bf23a-tpneo0-tzkd63-1jr1u.sj.gotochinatown.net#%40happ_tmn
 tuic://989aa406-ea9b-11ef-97da-f23c91cfbbc9:989aa406-ea9b-11ef-97da-f23c91cfbbc9@047228c5-tpneo0-tqrm5y-1rnrp.pccw6.hyhuawei.com:443?congestion_control=bbr&udp_relay_mode=native&alpn=h3&sni=047228c5-tpneo0-tqrm5y-1rnrp.pccw6.hyhuawei.com#%40happ_tmn
+tuic://2c01eae6-0b6a-11ee-a058-f23c91369f2d:2c01eae6-0b6a-11ee-a058-f23c91369f2d@104bf23a-tpneo0-tzkd63-1jr1u.sj.gotochinatown.net:443#%40happ_tmn
