@@ -47,6 +47,7 @@ hysteria2://qQe1z5kU8kN6SlKnDt9Ru3Qp@vpn-sg-001.fastervpn.world:443?sni=127.0.0.
 hysteria2://e4499a62-0cfe-11eb-ad8c-f23c9164ca5d@cc8059bf-tpneo0-tpftcp-13x18.hk3.hyhuawei.com:443?sni=cc8059bf-tpneo0-tpftcp-13x18.hk3.hyhuawei.com#%40happ_tmn
 hysteria2://3be8cba8-b721-11ec-8b04-f23c91cfbbc9@116.48.34.227:443?sni=3362983f-tpneo0-twuk0i-1hzyr.hk3.hyhuawei.com#%F0%9F%87%A8%F0%9F%87%B3%20%40happ_tmn
 hysteria2://7ltdv0p-ThUzWHLNKwejOnmWRVfgq7gswzL34GP_7n8@48.102.229.114:443?sni=der.substituteme.space#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
+hysteria2://91df5a86-fcdd-11ef-94aa-f23c913c8d2b@116.48.34.227:443?sni=50b839ae-tmm5c0-tuklme-ueq.hk3.hyhuawei.com#%F0%9F%87%A8%F0%9F%87%B3%20%40happ_tmn
 hysteria2://f9a14d86-0df3-430b-a130-d3b1e7dbc90d@kiosktheme.comparecarprices.org:443?sni=kiosktheme.comparecarprices.org#%40happ_tmn
 hysteria2://ea800f9e-ca6c-11ef-8e74-f23c913c8d2b@203.198.86.142:443?sni=a5d152e9-tpneo0-traezq-1t5n1.nw4.hyhuawei.com#%F0%9F%87%A8%F0%9F%87%B3%20%40happ_tmn
 hysteria2://adbd0a82-3336-11ed-bd7c-f23c913c8d2b@8a10b982-tmm5c0-truoje-1uni.nw4.hyhuawei.com:443?sni=8a10b982-tmm5c0-truoje-1uni.nw4.hyhuawei.com#%40happ_tmn
@@ -205,6 +206,7 @@ hysteria2://40e084d6-0316-11f0-90e2-f23c913c8d2b@11b15510-tpneo0-u0aht1-1rz5s.hk
 hysteria2://f609abb4-ed17-11ee-9fa2-f23c9164ca5d@9f9c0aac-tpneo0-txfm0f-1qxa1.nw4.hyhuawei.com:443?sni=9f9c0aac-tpneo0-txfm0f-1qxa1.nw4.hyhuawei.com#%40happ_tmn
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.213:13337?sni=mother-earth.fyi#%F0%9F%87%A6%F0%9F%87%AA%20%40happ_tmn
 hysteria2://8f99107c-f091-11ee-9935-f23c9164ca5d@2e0c62b2-tpneo0-tvh2gy-1qzi1.hk3.hyhuawei.com:443?sni=2e0c62b2-tpneo0-tvh2gy-1qzi1.hk3.hyhuawei.com#%40happ_tmn
+hysteria2://5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b@116.48.34.227:443?sni=03c584c0-tlsio0-tvvhcz-tl32.hk3.hyhuawei.com#%F0%9F%87%A8%F0%9F%87%B3%20%40happ_tmn
 hysteria2://526a1128-7487-11ee-9bca-f23c913c8d2b@116.48.34.227:443?sni=eaadc64b-tpneo0-tpw4i4-1pckg.hk3.hyhuawei.com#%F0%9F%87%A8%F0%9F%87%B3%20%40happ_tmn
 hysteria2://f9a14d86-0df3-430b-a130-d3b1e7dbc90d@membercypress.dost-self.co.uk:443?sni=membercypress.dost-self.co.uk#%40happ_tmn
 hysteria2://f9a14d86-0df3-430b-a130-d3b1e7dbc90d@juniperprimary.comparecarprices.org:443?sni=juniperprimary.comparecarprices.org#%40happ_tmn
@@ -499,3 +501,5 @@ hysteria2://f9a14d86-0df3-430b-a130-d3b1e7dbc90d@144.31.109.227:443?sni=juniperp
 hysteria2://a2313fba-74a6-11ed-a8bf-f23c91cfbbc9@116.48.34.227:443?sni=7fd7c72c-tlsio0-trg4wh-z65w.hk3.hyhuawei.com#%F0%9F%87%A8%F0%9F%87%B3%20%40happ_tmn
 hysteria2://92bd8c68-6434-11ee-b644-f23c91cfbbc9@203.198.86.142:443?sni=88f7008b-tmm5c0-tonrqx-1khwf.nw4.hyhuawei.com#%F0%9F%87%A8%F0%9F%87%B3%20%40happ_tmn
 hysteria2://ae5338ae-9a70-58c9-3d47-7d54a5675715@203.198.86.142:443?sni=ea47f944-tmm5c0-tv7dx2-py5w.nw4.hyhuawei.com#%F0%9F%87%A8%F0%9F%87%B3%20%40happ_tmn
+hysteria2://eac84acd-2fd2-4c61-8ed7-05c008f00d25@150.251.142.35:8443?sni=speedtestmark.com&insecure=0#%F0%9F%87%B3%F0%9F%87%B1%20%40happ_tmn
+hysteria2://89a4df1a-9b59-42e9-8dea-f859b0161d29@13.143.133.204:443?sni=node.unlocknet.store&insecure=0#%F0%9F%87%A9%F0%9F%87%AA%20%40happ_tmn
