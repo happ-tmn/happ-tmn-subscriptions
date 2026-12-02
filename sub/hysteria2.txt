@@ -108,4 +108,3 @@ hysteria2://b1490307-d693-4392-8f32-a3f7cc139202@185.168.208.244:443?sni=deltaho
 hysteria2://maintell@152.70.237.123:2053?sni=152.70.237.123#%F0%9F%87%B0%F0%9F%87%B7%20%40happ_tmn
 hysteria2://1060.d00e8cdf703966d08413ee98@31.77.156.33:443?sni=edge-c6.fastengop.online#%F0%9F%87%A9%F0%9F%87%AA%20%40happ_tmn
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?sni=vpn-tw-002.fastervpn.world#%40happ_tmn
-hysteria2://b1490307-d693-4392-8f32-a3f7cc139202@193.233.127.209:443?sni=trendslate.nem-osh-rkp.net&insecure=0#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
