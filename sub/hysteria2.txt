@@ -204,6 +204,7 @@ hysteria2://CyG0RFxMjzs41uQD4OLuHQ==@150.230.229.100:20000?sni=hy2-br2.whuiy.xyz
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?sni=https:#%40happ_tmn
 hysteria2://fb721937-6284-4892-9cbd-c3ba2cb66b4a@171.22.138.3:8451?sni=171-22-138-3.sslip.io&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria2://af7ddbb2-3567-11ec-bd7c-f23c913c8d2b@112.119.212.188:443?sni=61b2ab79-tmm5c0-u1q5od-t6fv.hk3.hyhuawei.com#%F0%9F%87%A8%F0%9F%87%B3%20%40happ_tmn
+hysteria2://fac56a32-99c9-4a99-b617-2226513bc733@189.74.114.60:54183?sni=outh.yandex-cloud.org#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria2://1cce7df2-251c-11ee-9409-f23c9164ca5d@633b0024-tmm5c0-ttx5yr-1j0y6.hk3.hyhuawei.com:443/#%40happ_tmn
 hysteria2://25b2699a-e18e-11ec-8e69-f23c91cfbbc9@112.119.212.188:443?sni=01262b42-tpneo0-tpf7z8-yjq0.hk3.hyhuawei.com#%F0%9F%87%A8%F0%9F%87%B3%20%40happ_tmn
 hysteria2://88f6e3c4-1d01-11ef-812c-f23c91cfbbc9@39c48c32-tlsio0-trdynx-1rk9y.hk3.hyhuawei.com:443?sni=39c48c32-tlsio0-trdynx-1rk9y.hk3.hyhuawei.com&security=tls#%40happ_tmn
@@ -378,3 +379,4 @@ hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160?sni=138.2.73.238
 hysteria2://f7d95364-607b-11ee-93af-f23c91369f2d@e49952e3-tmm5c0-tv7zgh-1ijh5.hk3.hyhuawei.com:443?sni=e49952e3-tmm5c0-tv7zgh-1ijh5.hk3.hyhuawei.com#%40happ_tmn
 hysteria2://c11ff50c-f582-11ee-94df-f23c9164ca5d@112.119.212.188:443?sni=a21a7d22-tpneo0-u3xqxa-1q91p.hk3.hyhuawei.com#%F0%9F%87%A8%F0%9F%87%B3%20%40happ_tmn
 hysteria2://e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9@112.119.212.188:443?sni=6162db56-tpneo0-tqdv24-19xg1.hk3.hyhuawei.com#%F0%9F%87%A8%F0%9F%87%B3%20%40happ_tmn
+hy2://ePPsH1bMFD@23.141.172.229:50541?insecure=1#%F0%9F%87%AD%F0%9F%87%B0%20%40happ_tmn
