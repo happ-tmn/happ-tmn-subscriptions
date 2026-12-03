@@ -13,4 +13,5 @@ tuic://989aa406-ea9b-11ef-97da-f23c91cfbbc9:989aa406-ea9b-11ef-97da-f23c91cfbbc9
 tuic://e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9:e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9@0b72b57d-tpneo0-tqdv24-19xg1.pccw6.hyhuawei.com:443#%40happ_tmn
 tuic://af7ddbb2-3567-11ec-bd7c-f23c913c8d2b:af7ddbb2-3567-11ec-bd7c-f23c913c8d2b@0e8a885d-tpneo0-u1q5od-t6fv.pccw6.hyhuawei.com:443#%40happ_tmn
 tuic://d6abdbda-fe9d-11ec-bb74-f23c9164ca5d:d6abdbda-fe9d-11ec-bb74-f23c9164ca5d@09d8a4bf-tpneo0-tw661e-1isea.pccw6.hyhuawei.com:443?congestion_control=bbr&udp_relay_mode=native&alpn=h3&sni=09d8a4bf-tpneo0-tw661e-1isea.pccw6.hyhuawei.com#%40happ_tmn
+tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@quick2.634570.xyz:33556?security=tls&sni=quick2.634570.xyz&alpn=h3#%40happ_tmn
 tuic://af7ddbb2-3567-11ec-bd7c-f23c913c8d2b:af7ddbb2-3567-11ec-bd7c-f23c913c8d2b@0e8a885d-tpneo0-u1q5od-t6fv.pccw6.hyhuawei.com:443?congestion_control=bbr&udp_relay_mode=native&alpn=h3&sni=0e8a885d-tpneo0-u1q5od-t6fv.pccw6.hyhuawei.com#%40happ_tmn
