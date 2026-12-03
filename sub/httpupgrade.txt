@@ -12,6 +12,7 @@ vless://bf9cb7b9-48d8-480a-b391-17b324565b53@43.174.247.25:443?type=httpupgrade&
 vless://fb721937-6284-00ca-9cbd-c3ba2cb66b4a@171.22.138.4:8417?type=httpupgrade&security=tls&fp=firefox&sni=171-22-138-4.sslip.io&path=/dn/upgrade&host=171-22-138-4.sslip.io#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 vless://05b8bddf-ff28-4504-b12a-33df21f52319@2.27.243.120:443?type=httpupgrade&security=tls&fp=firefox&sni=germanyhetz.onlineblog.ir&path=/#%F0%9F%87%B3%F0%9F%87%B1%20%40happ_tmn
 vless://fb721937-6284-0003-9cbd-c3ba2cb66b4a@171.22.138.3:8415?type=httpupgrade&security=tls&fp=firefox&sni=171-22-138-3.sslip.io&path=/dn/upgrade&host=171-22-138-3.sslip.io#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
+vless://bf9cb7b9-48d8-480a-b391-17b324565b53@www.wjzhx.com:443?type=httpupgrade&security=tls&encryption=mlkem768x25519plus.native.0rtt.4gylpigq6a1stz3qqghgtbzd_tfxo-xwovqyk37bgb4&fp=firefox&sni=www.wjzhx.com&path=/up&host=d1h.ircloud.space#%40happ_tmn
 vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@104.21.28.121:443?type=httpupgrade&security=tls&fp=firefox&sni=3.66-02.kdns.fr&path=/75ORQgNr6jZIslIsSj&host=3.66-02.kdns.fr#%40happ_tmn
 vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@qqqqqqq.33-02.kdns.fr:443?type=httpupgrade&security=tls&fp=chrome&sni=qqqqqqq.33-02.kdns.fr&path=/WszDPCAg5aSGUcUART0iRzqa&host=qqqqqqq.33-02.kdns.fr#%40happ_tmn
 vless://05b8bddf-ff28-4504-b12a-33df21f52319@2.27.243.120:443?type=httpupgrade&security=tls&fp=firefox&sni=germanyhetz.onlineblog.ir#%F0%9F%87%B3%F0%9F%87%B1%20%40happ_tmn
