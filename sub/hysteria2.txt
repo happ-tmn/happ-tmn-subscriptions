@@ -401,6 +401,7 @@ hysteria2://40fb1315-191a-11ed-b0ca-f23c91cfbbc9@0c8a39e2-tmkao0-tqsp0c-1imi4.sg
 hysteria2://d095ecc6-7b69-11eb-b77b-f23c913c8d2b@64.32.13.230:443?sni=ac8140ad-tmm5c0-tvk1qn-19les.los.hyhuawei.com#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
 hysteria2://3fed19ea-1671-11f0-bd2e-f23c9164ca5d@a63e96ac-tlsio0-twj07b-fm2v.hk3.hyhuawei.com:443?sni=a63e96ac-tlsio0-twj07b-fm2v.hk3.hyhuawei.com&security=tls#%40happ_tmn
 hysteria2://8e0f8ef2-5fe3-11ec-a8bf-f23c91cfbbc9@64.32.13.230:443?sni=807fc395-tmm5c0-u5ip77-duku.los.hyhuawei.com#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
+hysteria2://self:x6uDCwbYrdqPUcmotDvuGXOi@vps.wannian.fun:8444?sni=vps.wannian.fun#%40happ_tmn
 hysteria2://c11ff50c-f582-11ee-94df-f23c9164ca5d@119.236.249.180:443?sni=a21a7d22-tpneo0-u3xqxa-1q91p.hk3.hyhuawei.com#%F0%9F%87%A8%F0%9F%87%B3%20%40happ_tmn
 hysteria2://28213b50-7ed5-11ee-add6-f23c91369f2d@f7f4da49-tmm5c0-tqgocx-1plv4.hk3.hyhuawei.com:443?sni=f7f4da49-tmm5c0-tqgocx-1plv4.hk3.hyhuawei.com#%40happ_tmn
 hysteria2://bb85e074-b0c2-11ea-ad28-f23c913c8d2b@ba12df7e-tpneo0-ts2s0s-m0b9.sg7.hyhuawei.com:443?sni=ba12df7e-tpneo0-ts2s0s-m0b9.sg7.hyhuawei.com#%40happ_tmn
@@ -484,6 +485,7 @@ hysteria2://1cce7df2-251c-11ee-9409-f23c9164ca5d@119.236.249.180:443?sni=19b3144
 hysteria2://861726bb-c61a-b0e0-99fa-5ddfdcf21902@e970bbdd-tpneo0-ttxkqc-e06r.hk3.hyhuawei.com:443?sni=e970bbdd-tpneo0-ttxkqc-e06r.hk3.hyhuawei.com#%40happ_tmn
 hysteria2://3f514ea2-4662-11ed-a8bf-f23c91cfbbc9@112.119.212.188:443?sni=50dc16b5-tmm5c0-tmj4pk-1kcpe.hk3.hyhuawei.com#%F0%9F%87%A8%F0%9F%87%B3%20%40happ_tmn
 hysteria2://91df5a86-fcdd-11ef-94aa-f23c913c8d2b@488c1b92-tmm5c0-tuklme-ueq.sg7.hyhuawei.com:443?sni=488c1b92-tmm5c0-tuklme-ueq.sg7.hyhuawei.com#%40happ_tmn
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se.alderfield.apruxdomain.xyz:443?sni=se.alderfield.apruxdomain.xyz#%40happ_tmn
 hysteria2://5acc7a7c-d7ea-11eb-8673-f23c9164ca5d@20247da3-tmm5c0-u1dz9j-12hj8.hk3.hyhuawei.com:443?sni=20247da3-tmm5c0-u1dz9j-12hj8.hk3.hyhuawei.com#%40happ_tmn
 hysteria2://gf1:gfhysteria2024@66.94.121.46:443?sni=vk.com#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
 hysteria2://3f514ea2-4662-11ed-a8bf-f23c91cfbbc9@50dc16b5-tmm5c0-tmj4pk-1kcpe.hk3.hyhuawei.com:443?sni=50dc16b5-tmm5c0-tmj4pk-1kcpe.hk3.hyhuawei.com#%40happ_tmn
@@ -580,7 +582,6 @@ hysteria2://367e233c-2f54-11ee-9ae1-f23c9164ca5d@64.32.13.230:443?sni=7498a61c-t
 hysteria2://bd515574-3b10-11ee-ac14-f23c9164ca5d@112.119.212.188:443?sni=b08d347f-tmm5c0-tu0ezx-1m7l4.hk3.hyhuawei.com#%F0%9F%87%A8%F0%9F%87%B3%20%40happ_tmn
 hysteria2://fcd39788-ca23-11ed-86e2-f23c913c8d2b@112.119.212.188:443?sni=a3aababd-tlsio0-u2e9xs-2b2n.hk3.hyhuawei.com#%F0%9F%87%A8%F0%9F%87%B3%20%40happ_tmn
 hysteria2://88f6e3c4-1d01-11ef-812c-f23c91cfbbc9@8c9068e7-tmm5c0-trdynx-1rk9y.sg7.hyhuawei.com:443?sni=8c9068e7-tmm5c0-trdynx-1rk9y.sg7.hyhuawei.com#%40happ_tmn
-hysteria2://self:x6uDCwbYrdqPUcmotDvuGXOi@vps.wannian.fun:8444?sni=vps.wannian.fun#%40happ_tmn
 hysteria2://e3fdbd22-8c17-11ee-ace4-f23c913c8d2b@203.198.86.142:443?sni=aa4217ca-tpneo0-tphxte-1h5u7.nw4.hyhuawei.com#%F0%9F%87%A8%F0%9F%87%B3%20%40happ_tmn
 hysteria2://f7d95364-607b-11ee-93af-f23c91369f2d@e49952e3-tmm5c0-tv7zgh-1ijh5.hk3.hyhuawei.com:443?sni=e49952e3-tmm5c0-tv7zgh-1ijh5.hk3.hyhuawei.com#%40happ_tmn
 hysteria2://c11ff50c-f582-11ee-94df-f23c9164ca5d@112.119.212.188:443?sni=a21a7d22-tpneo0-u3xqxa-1q91p.hk3.hyhuawei.com#%F0%9F%87%A8%F0%9F%87%B3%20%40happ_tmn
