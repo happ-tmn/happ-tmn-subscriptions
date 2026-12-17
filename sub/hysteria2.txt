@@ -4,6 +4,7 @@ hysteria2://2621ab20b7e37eedec887eb440063566@129.146.93.145:443?sni=www.bing.com
 hysteria2://bd38d2fe-b680-4441-b33c-0f2d3baa6fb7@189.74.114.207:54183?sni=streamquay.top#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?sni=www.godotengine.org&pinSHA256=70:11:D3:D0:D2:D1:F2:28:54:4F:FD:92:C1:4F:0D:C4:D0:11:A1:A3:68:2D:85:A7:1B:91:3D:16:1F:D4:1A:61#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria2://a2edd337-cfd7-4ba6-830f-835da0994e59@144.31.174.180:8443?sni=speedtestmark.com#%F0%9F%87%B3%F0%9F%87%B1%20%40happ_tmn
+hysteria://137.175.82.41:35678?protocol=udp&auth=dongtaiwang.com&peer=bing.com&alpn=h3&upmbps=20&downmbps=20#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
 hysteria2://NS7FURzCx_K7nfa50vG69q3qEUjgj5jy@143.246.139.172:1701?sni=ukprocom.lahey.one#%F0%9F%87%AA%F0%9F%87%B8%20%40happ_tmn
 hysteria2://44e76f8c-7362-11ec-bb74-f23c9164ca5d@119.236.125.16:443?sni=8c05abce-tnhmo0-tohhws-zn8y.hk3.hyhuawei.com#%F0%9F%87%A8%F0%9F%87%B3%20%40happ_tmn
 hysteria2://22447f23-cd59-4539-8b2d-2835bb626347@189.74.114.174:54183?sni=yandex.volgatrassa.top&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
@@ -11,6 +12,7 @@ hysteria2://FuxeHy2_2026Pass@oracle.fuxe-source.top:443?sni=oracle.fuxe-source.t
 hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.83.219:443?sni=www.godotengine.org&security=tls&pinSHA256=70:11:D3:D0:D2:D1:F2:28:54:4F:FD:92:C1:4F:0D:C4:D0:11:A1:A3:68:2D:85:A7:1B:91:3D:16:1F:D4:1A:61#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria2://dc45b818-f610-40d2-8705-b719e37e0913@189.74.114.175:54183?sni=streamquay.top#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria2://a4f74ad3-a4b0-469f-8098-4764c59cd876@78.17.47.173:443?sni=memes-flows.duckdns.org#%F0%9F%87%AB%F0%9F%87%AE%20%40happ_tmn
+hysteria2://df9a831b-0e76-473e-bd28-1f1c50a8e6cb@189.74.114.208:54183?sni=route-to-yandex.top#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria2://44e76f8c-7362-11ec-bb74-f23c9164ca5d@3c9aeca5-tpp9c0-tq2wks-zn8y.hk3.hyhuawei.com:443#%40happ_tmn
 hysteria://137.175.82.43:20022?alpn=h3&auth_str=dongtaiwang.com&downmbps=20&obfsParam=&peer=bing.com&upmbps=20&udp=true&auth=dongtaiwang.com#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
 hysteria2://41e2fe48-b476-49a6-b7e9-7f5729f3fff4@20.27.136.121:3488?sni=admin.blob.core.windows.net#%F0%9F%87%AF%F0%9F%87%B5%20%40happ_tmn
@@ -40,6 +42,7 @@ hysteria2://029912f6-5b5e-409f-9358-67f1a1d0f980@185.173.225.38:10023?sni=noded1
 hysteria2://ce72a1ed-d74d-4e2c-9114-9633760a18a8@api.willowferry.top:54183?sni=api.willowferry.top#%40happ_tmn
 hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.38.181:443?sni=www.godotengine.org#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria://137.175.82.41:20022?alpn=h3&auth_str=dongtaiwang.com&downmbps=55&obfsParam=&peer=bing.com&sub_tag=noCache&upmbps=11&udp=true&auth=dongtaiwang.com#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
+hysteria2://4f689be8-f91a-4a8f-8416-19c135774def@189.74.114.208:54183?sni=route-to-yandex.top&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria2://a1af96a453698e684a4837a5112cb1b2@129.153.220.80:443?sni=www.bing.com#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
 hysteria2://bd38d2fe-b680-4441-b33c-0f2d3baa6fb7@189.74.114.175:54183?sni=streamquay.top&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria2://VwpGTdzKWXbY-JKl@82.24.145.182:25537?obfs=salamander&obfs-password=HkvxUCLfKAbawsbNWtSP&pinSHA256=9380f3150b49d19d24f120adc4fc8facb1a9b1a1763ab7b4c0b321c0769595a8#%F0%9F%87%A8%F0%9F%87%B3%20%40happ_tmn
@@ -49,3 +52,4 @@ hysteria2://loV7C0Tyq2mqfgFf@217.217.88.142:8443?sni=217.217.88.142.sslip.io#%F0
 hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.83.219:443?sni=www.godotengine.org#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria2://7FAvVWumTI1Uzoc-eRgqgBYpuKUfHbeS@45.67.136.51:27004?sni=udp.happ-zeissvpn.online&obfs=salamander&obfs-password=DvfLil8590A18A4I2pf0_wpU#%F0%9F%87%B3%F0%9F%87%B1%20%40happ_tmn
 hysteria2://ce72a1ed-d74d-4e2c-9114-9633760a18a8@189.74.114.170:54183?sni=api.siltmeadow.top#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
+hysteria2://YAzkouyV0NDkUEt0sZL0qQ@107.149.185.105:8443?sni=107.149.185.105&insecure=1#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
