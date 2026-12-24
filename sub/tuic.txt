@@ -1,2 +1,0 @@
-tuic://e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9:e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9@0b72b57d-tpneo0-tqdv24-19xg1.pccw6.hyhuawei.com:443#%40happ_tmn
-tuic://e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9:e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9@0b72b57d-tpneo0-tqdv24-19xg1.pccw6.hyhuawei.com:443?congestion_control=bbr&udp_relay_mode=native&alpn=h3&sni=0b72b57d-tpneo0-tqdv24-19xg1.pccw6.hyhuawei.com#%40happ_tmn
