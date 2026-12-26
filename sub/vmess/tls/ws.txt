@@ -5,14 +5,15 @@ vmess://0cf6d970-3f1d-4aae-a989-92a8f76ae3db@cf.877771.xyz:443?type=ws&security=
 vmess://6a89a215-22bf-4bd7-9642-b95b2e09583a@guanwang.awsno.com:443?type=ws&security=tls&path=/hls/cctv5phd.m3u8&host=guanwang.awsno.com#%40happ_tmn
 vmess://0cf6d970-3f1d-4aae-a989-92a8f76ae3db@cf.877771.xyz:443?type=ws&security=tls&path=/ws?ed=2048&host=vmess.lbw666.dpdns.org#%40happ_tmn
 vmess://0cf6d970-3f1d-4aae-a989-92a8f76ae3db@cf.877771.xyz:443?type=ws&security=tls&path=/ws&host=vmess.lbw666.dpdns.org&sni=vmess.lbw666.dpdns.org&fp=random#%40happ_tmn
-vmess://6a89a215-22bf-4bd7-9642-b95b2e09583a@172.67.190.164:443?encryption=auto&type=ws&security=tls&path=/hls/cctv5phd.m3u8&host=guanwang.awsno.com&sni=guanwang.awsno.com&global_padding=true&authenticated_length=false#%40happ_tmn
+vmess://60441548-b68e-43b2-8191-e3b884be4b3c@172.64.80.1:8443?type=ws&security=tls&path=/lMnsZUN4/&host=v2ray1.dozapp.xyz#%40happ_tmn
 vmess://60441548-b68e-43b2-8191-e3b884be4b3c@104.17.77.77:8443?type=ws&security=true&path=/lMnsZUN4/&host=v2ray1.dozapp.xyz#%40happ_tmn
 vmess://0cf6d970-3f1d-4aae-a989-92a8f76ae3db@www.npmjs.com:443?type=ws&security=tls&path=/ws&host=vmess.lbw666.dpdns.org&sni=vmess.lbw666.dpdns.org&fp=chrome#%40happ_tmn
 vmess://bdfee175-0644-47d0-ac5a-1b10a42629d2@46.38.147.175:2082?type=ws&security=tls&sni=liteping2.iblueweb.casa&fp=firefox#%F0%9F%87%AE%F0%9F%87%B7%20%40happ_tmn
 vmess://60441548-b68e-43b2-8191-e3b884be4b3c@104.17.77.77:8443?encryption=none&type=ws&security=tls&path=/lMnsZUN4/&host=v2ray1.dozapp.xyz#%40happ_tmn
+vmess://6a89a215-22bf-4bd7-9642-b95b2e09583a@guanwang.awsno.com:443?type=ws&security=tls&path=/hls/cctv5phd.m3u8&host=guanwang.awsno.com&sni=guanwang.awsno.com#%40happ_tmn
 vmess://60441548-b68e-43b2-8191-e3b884be4b3c@104.27.0.1:8443?type=ws&security=tls&path=/lMnsZUN4/&host=v2ray1.dozapp.xyz&sni=v2ray1.dozapp.xyz&fp=chrome#%40happ_tmn
-vmess://60441548-b68e-43b2-8191-e3b884be4b3c@162.159.140.245:8443?type=ws&security=tls&path=/lMnsZUN4/&host=v2ray1.dozapp.xyz#%40happ_tmn
 vmess://60441548-b68e-43b2-8191-e3b884be4b3c@104.17.77.77:8443?encryption=none&type=ws&security=tls&path=/lMnsZUN4/&host=v2ray1.dozapp.xyz&sni=v2ray1.dozapp.xyz#%40happ_tmn
+vmess://0cf6d970-3f1d-4aae-a989-92a8f76ae3db@www.npmjs.com:443?type=ws&security=tls&path=/ws&host=vmess.lbw666.dpdns.org&sni=vmess.lbw666.dpdns.org#%40happ_tmn
 vmess://6a89a215-22bf-4bd7-9642-b95b2e09583a@172.67.190.164:443?type=ws&security=tls&path=/hls/cctv5phd.m3u8&host=guanwang.awsno.com&sni=guanwang.awsno.com&fp=firefox#%40happ_tmn
 vmess://60441548-b68e-43b2-8191-e3b884be4b3c@188.114.96.3:8443?type=ws&security=tls&path=/lMnsZUN4/&host=v2ray1.dozapp.xyz&sni=v2ray1.dozapp.xyz&fp=firefox#%40happ_tmn
 vmess://60441548-b68e-43b2-8191-e3b884be4b3c@172.67.161.144:8443?type=ws&security=tls&path=/lMnsZUN4/&host=v2ray1.dozapp.xyz&sni=v2ray1.dozapp.xyz&fp=random#%40happ_tmn
@@ -20,5 +21,3 @@ vmess://8a92bbf2-a087-43f9-9ea0-0058f760d521@195.208.65.155:443?type=ws&security
 vmess://6a89a215-22bf-4bd7-9642-b95b2e09583a@188.114.99.137:443?type=ws&security=tls&path=/hls/cctv5phd.m3u8?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&host=guanwang.awsno.com&sni=guanwang.awsno.com#%40happ_tmn
 vmess://60441548-b68e-43b2-8191-e3b884be4b3c@104.25.0.1:8443?type=ws&security=tls&path=/lMnsZUN4/&host=v2ray1.dozapp.xyz&sni=v2ray1.dozapp.xyz#%40happ_tmn
 vmess://6a89a215-22bf-4bd7-9642-b95b2e09583a@172.67.190.164:443?type=ws&security=tls&path=/hls/cctv5phd.m3u8&host=guanwang.awsno.com&sni=guanwang.awsno.com&fp=chrome#%40happ_tmn
-vmess://eyJhZGQiOiI4OS40NC4xOTMuNTIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiMzQ0MTcyMTAtZmRkNy00MTY4LWY5OWYtOWI2OGU4ODc0YTdkIiwibmFtZSI6IktaIPCfh7Dwn4e/IHwgQFJheWRpa2FseCB8IDc4QTU1MCIsIm5ldCI6IndzIiwicGF0aCI6Ii83Nzg4L3NlY3JldCIsInBvcnQiOiI0NDMiLCJwcyI6IvCfh7Dwn4e/IEBoYXBwX3RtbiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ6aG9uZ3lhLmdsbnlobGdjLmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
-vmess://eyJhZGQiOiJ3d3cubnBtanMuY29tIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6ImNocm9tZSIsImhvc3QiOiJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwiaWQiOiIwY2Y2ZDk3MC0zZjFkLTRhYWUtYTk4OS05MmE4Zjc2YWUzZGIiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgRjQ2QTNBIiwibmV0Ijoid3MiLCJwYXRoIjoiL3dzIiwicG9ydCI6IjQ0MyIsInBzIjoiQGhhcHBfdG1uIiwic2N5IjoiYXV0byIsInNuaSI6InZtZXNzLmxidzY2Ni5kcGRucy5vcmciLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
