@@ -4,7 +4,9 @@ hysteria2://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@152.234.218.131:24446?sni=zerov
 hysteria2://7bd7c4aa-52c4-482c-bdcc-e7380fa6b5fe@82.117.87.133:20010?sni=g.play2go.gay&obfs-password=-bgbhGhG9yC-MCAQ6pJCHuycKqC7y9V5gXw_mKv8qpE&security=tls#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.38.94:47751?sni=api.push.apple.com&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY#%F0%9F%87%B3%F0%9F%87%B1%20%40happ_tmn
 hysteria2://65cce62b-c419-4c6b-9471-7f909217ac49@34.31.250.243:43439?sni=www.bing.com#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
+hysteria2://ce5d0e6c-ba0d-4a72-8ebb-7f192e874c70@194.61.234.86:39488?sni=live.anime-together.club#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@46.137.197.140:443?sni=www.bing.com&pinSHA256=C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2#%F0%9F%87%B8%F0%9F%87%AC%20%40happ_tmn
+hysteria2://1798749581:ae0a242b-6427-4dca-917c-0a383ba9448b:sB2T71rmYurZZY7Yt8nNA-onYzKjC71PG4rCyM1UcGo@185.137.233.132:36112?sni=us2.lumacache.com&obfs=salamander&obfs-password=1340d5a417ab755ba7296541c62ec631192bfaefa6ff06b3&security=tls#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria://137.175.82.41:25672?alpn=h3&auth=dongtaiwang.com&downmbps=55&password=dongtaiwang.com&servername=bing.com&peer=bing.com&sub_tag=R002-260618&upmbps=11&x_toolall-mihomo=true&udp=true#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
 hysteria2://40fb1315-191a-11ed-b0ca-f23c91cfbbc9@83f84903-tmkao0-tqsp0c-1imi4.hk3.hyhuawei.com:443?sni=83f84903-tmkao0-tqsp0c-1imi4.hk3.hyhuawei.com#%40happ_tmn
 hysteria2://7bd7c4aa-52c4-482c-bdcc-e7380fa6b5fe@82.117.87.133:20011?sni=metrics.prismix.cc&obfs=salamander&obfs-password=-bgbhGhG9yC-MCAQ6pJCHuycKqC7y9V5gXw_mKv8qpE#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
@@ -20,10 +22,14 @@ hysteria://137.175.82.44:25673?alpn=h3&auth=dongtaiwang.com&downmbps=55&sub_tag=
 hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.239.238.54:47751?sni=api.push.apple.com&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY#%F0%9F%87%B3%F0%9F%87%B1%20%40happ_tmn
 hysteria2://7bd7c4aa-52c4-482c-bdcc-e7380fa6b5fe@82.117.87.133:20010?sni=g.play2go.gay&obfs=salamander&obfs-password=-bgbhGhG9yC-MCAQ6pJCHuycKqC7y9V5gXw_mKv8qpE#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria://137.175.82.41:20022?alpn=h3&auth=dongtaiwang.com&downmbps=55&password=dongtaiwang.com&servername=bing.com&peer=bing.com&sub_tag=R002-260618&upmbps=11&x_toolall-mihomo=true&udp=true#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
-hysteria2://582a847f01e579fdf56d299f5ea7e080bb40988b434bd5b63c6f36175d2742fe@172.104.203.43:31443?sni=api.push.apple.com&obfs=salamander&obfs-password=DuyU1j1JaA426Xyo3yowNl1BWmghYQC2#%F0%9F%87%A9%F0%9F%87%AA%20%40happ_tmn
 hysteria2://40fb1315-191a-11ed-b0ca-f23c91cfbbc9@fa86aac8-tmeqo0-0-1imi4.nw4.hyhuawei.com:443?sni=fa86aac8-tmeqo0-0-1imi4.nw4.hyhuawei.com#%40happ_tmn
+hysteria2://ce5d0e6c-ba0d-4a72-8ebb-7f192e874c70@live.anime-together.club:39488?sni=live.anime-together.club&security=tls#%40happ_tmn
+hysteria2://1798749581:ae0a242b-6427-4dca-917c-0a383ba9448b:2iTYf2bbLWLq-YLeI4vPQFWriyRQXyc1vR376gVcua4@84.38.185.57:36109?sni=nl3.lumacache.com&obfs=salamander&obfs-password=9bb2b3afa0f45b0a269b715272dfddf83fada486866b1d2f&security=tls#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
+hysteria2://582a847f01e579fdf56d299f5ea7e080bb40988b434bd5b63c6f36175d2742fe@172.104.203.43:31443?sni=api.push.apple.com&obfs=salamander&obfs-password=DuyU1j1JaA426Xyo3yowNl1BWmghYQC2#%F0%9F%87%A9%F0%9F%87%AA%20%40happ_tmn
+hysteria2://1798749581:ae0a242b-6427-4dca-917c-0a383ba9448b:MiJkfm6CFyxPm5ptyAV5zh_ai4pv5dGFWSJPzto8vGo@185.137.233.132:36115?sni=nl4.lumacache.com&obfs=salamander&obfs-password=6a8f7e2b80ba0ed722d1fce6fc5192554bbdc8b162e59b0d&security=tls#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria://137.175.82.42:20022?alpn=h3&auth=dongtaiwang.com&downmbps=20&password=dongtaiwang.com&servername=bing.com&peer=bing.com&upmbps=20&x_toolall-mihomo=true&udp=true#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
 hysteria2://28b48446ccb714a831ed40b9dbd845e9@104.105.95.80:52446?sni=api.push.apple.com&obfs=salamander&obfs-password=38db7215428a2328ac66f512b3782c7d#%F0%9F%87%AE%F0%9F%87%B9%20%40happ_tmn
+hysteria2://1798749581:ae0a242b-6427-4dca-917c-0a383ba9448b:zNO4bfBhfxlldXoTBnVBLDOu8b652rbu35LwpF3tgLs@84.38.185.57:36101?sni=de5.lumacache.com&obfs=salamander&obfs-password=edcb17ead27c2d7cb23b77ea296fc8cd775f29a23c407022&security=tls#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-fr-001.fastervpn.world:443?insecure=1#%40happ_tmn
 hysteria2://7bd7c4aa-52c4-482c-bdcc-e7380fa6b5fe@82.117.87.133:20011?sni=metrics.prismix.cc&obfs-password=-bgbhGhG9yC-MCAQ6pJCHuycKqC7y9V5gXw_mKv8qpE&security=tls#%F0%9F%87%B7%F0%9F%87%BA%20%40happ_tmn
 hysteria2://LLS2gyFrPRR7jh9o@107.174.28.106:443?sni=107.174.28.106#%F0%9F%87%BA%F0%9F%87%B8%20%40happ_tmn
